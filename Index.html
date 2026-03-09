@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portofolio Tugas Sekolah</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#111;
+color:white;
+line-height:1.6;
+}
+
+/* Navbar */
+
+header{
+background:#000;
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:20px;
+color:#ccc;
+font-weight:bold;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+}
+
+nav a:hover{
+color:gray;
+}
+
+/* Hero */
+
+.hero{
+text-align:center;
+padding:60px 20px;
+background:#1a1a1a;
+}
+
+.hero img{
+width:140px;
+height:140px;
+border-radius:50%;
+border:4px solid gray;
+margin-bottom:15px;
+}
+
+.hero h1{
+font-size:32px;
+}
+
+.hero p{
+color:#bbb;
+}
+
+/* Section */
+
+section{
+padding:60px 10%;
+}
+
+.title{
+text-align:center;
+margin-bottom:40px;
+font-size:28px;
+color:#ddd;
+}
+
+/* Profil */
+
+.profile{
+max-width:700px;
+margin:auto;
+color:#bbb;
+}
+
+/* Tugas */
+
+.tasks{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#1c1c1c;
+padding:20px;
+border-radius:8px;
+transition:0.3s;
+}
+
+.card:hover{
+background:#2a2a2a;
+transform:translateY(-5px);
+}
+
+.card h3{
+margin-bottom:10px;
+color:#eee;
+}
+
+/* Refleksi */
+
+.reflection{
+max-width:700px;
+margin:auto;
+color:#bbb;
+}
+
+/* Footer */
+
+footer{
+text-align:center;
+padding:20px;
+background:black;
+color:#777;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Portofolio Aydin</div>
+
+<nav>
+<a href="#profil">Profil</a>
+<a href="#tugas">Tugas</a>
+<a href="#refleksi">Refleksi</a>
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<div class="hero">
+
+<img src="https://i.pravatar.cc/300" alt="foto siswa">
+
+<h1>Aydin</h1>
+
+<p>Kelas : VII.2 </p>
+<p>Sekolah : SMPIT MUKHLISIN </p>
+
+</div>
+
+<!-- PROFIL -->
+
+<section id="profil">
+
+<h2 class="title">Profil Saya</h2>
+
+<div class="profile">
+
+<p>
+Saya adalah seorang siswa yang sedang belajar berbagai
+mata pelajaran di sekolah. Portofolio ini berisi beberapa
+tugas yang telah saya kerjakan selama proses pembelajaran.
+Melalui tugas-tugas ini saya belajar untuk berpikir kreatif,
+disiplin, dan bertanggung jawab.
+</p>
+
+</div>
+
+</section>
+
+<!-- TUGAS -->
+
+<section id="tugas">
+
+<h2 class="title">Tugas Sekolah</h2>
+
+<div class="tasks">
+
+<a href="indo.html" class="card">
+<h3>Tugas Bahasa Indonesia</h3>
+<p>Membuat teks laporan hasil observasi tentang lingkungan sekolah.</p>
+</a>    
+
+<a href="matematika.html" class="card">
+<h3>Tugas Matematika</h3>
+<p>Menyelesaikan soal tentang persamaan linear.</p>
+</a>
+
+<a href="IPA.html" class="card">
+<h3>Tugas IPA</h3>
+<p>Membuat laporan percobaan tentang perubahan wujud benda.</p>
+</a>
+
+<a href="informatika.html" class="card">
+<h3>Tugas Informatika</h3>
+<p>Membuat website sederhana menggunakan HTML dan CSS.</p>
+</a>
+
+<a href="IPS.html" class="card">
+<h3>Tugas IPS</h3>
+<p>Membuat laporan tentang ilmu sosial.</p>
+</a>
+
+<a href="PJOK.html" class="card">
+<h3>Tugas PJOK</h3>
+<p>Membuat laporan tentang aktivitas fisik dan kesehatan.</p>
+</a>
+
+
+</div>
+
+</section>
+
+<!-- REFLEKSI -->
+
+<section id="refleksi">
+
+<h2 class="title">Refleksi Belajar</h2>
+
+<div class="reflection">
+
+<p>
+Melalui tugas-tugas yang telah saya kerjakan,
+saya belajar banyak hal baru. Saya menjadi lebih
+mengerti materi pelajaran dan juga belajar
+mengatur waktu agar tugas dapat selesai tepat waktu.
+Saya berharap dapat terus meningkatkan kemampuan
+saya di masa depan.
+</p>
+
+<link rel="stylesheet" href="style.css">
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Portofolio Tugas Sekolah</p>
+
+</footer>
+
+</body>
+</html>
